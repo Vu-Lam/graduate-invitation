@@ -1,6 +1,20 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://graduate-invitation.onrender.com/api/:path*" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/:path*",
+      "destination": "https://graduate-invitation.onrender.com/api/:path*"
+    },
+    {
+      "source": "/tim-phap-ke",
+      "destination": "https://dharma-agent.vercel.app/tim-phap-ke"
+    },
+    {
+      "source": "/tim-phap-ke/:path*",
+      "destination": "https://dharma-agent.vercel.app/tim-phap-ke/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
